@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-865 -270 1999 806" width="1999" height="806" font-family="Virgil, Comic Sans MS, Noto Sans, sans-serif">
+<rect x="-865.1545175019056" y="-269.6210613579534" width="1998.728909415851" height="805.7431794675572" fill="#ffffff"/>
+<rect x="-828.3" y="-239.6" width="241.4" height="143.1" rx="12" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<rect x="-826.5" y="-69.2" width="442.0" height="185.2" rx="12" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<rect x="-835.2" y="154.9" width="323.2" height="183.0" rx="12" fill="none" stroke="#2f9e44" stroke-width="2"/>
+<rect x="-405.0" y="158.4" width="281.9" height="178.8" rx="12" fill="none" stroke="#2f9e44" stroke-width="2"/>
+<rect x="31.4" y="155.6" width="333.9" height="174.8" rx="12" fill="none" stroke="#2f9e44" stroke-width="2"/>
+<text font-size="20" fill="#1e1e1e" text-anchor="middle"><tspan x="-707.6" y="-162.6">seguradora AURORA</tspan></text>
+<text font-size="20" fill="#e03131" text-anchor="middle"><tspan x="-605.5" y="-21.1">empresa de ia</tspan><tspan x="-605.5" y="3.9">- ler documento em pdf</tspan><tspan x="-605.5" y="28.9">- responde perguntas sobre os pdfs com</tspan><tspan x="-605.5" y="53.9">citações</tspan><tspan x="-605.5" y="78.9">- abre um chamado de ticket por api</tspan></text>
+<text font-size="22.93764798914407" fill="#1e1e1e" text-anchor="start"><tspan x="-580.7" y="-209.9">Os pedidos de reembolso de sinistro chegam por e-mail, com fotos de celular, não com PDFs.</tspan><tspan x="-580.7" y="-181.3">A decisão de pagar ou não depende de regras que estão num sistema antigo em COBOL, consultado por uma tela de terminal.</tspan><tspan x="-580.7" y="-152.6">Os analistas levam em média 40 minutos por pedido; 70% dos pedidos são de valor baixo e quase sempre aprovados.</tspan><tspan x="-580.7" y="-123.9">O time jurídico exige que toda negativa seja revisada por uma pessoa.</tspan><tspan x="-580.7" y="-95.3">O sistema de tickets da Aurora é próprio e não tem a API que o produto espera.</tspan></text>
+<text font-size="45.51461326575742" fill="#1971c2" text-anchor="start"><tspan x="-343.9" y="6.4">o que eu quero no fim?</tspan></text>
+<text font-size="20" fill="#2f9e44" text-anchor="start"><tspan x="-352.4" y="56.1">A seguradora Aurora tem documentos que informam sobre reembolso e as regras de reembolso estão em um sistema legado.</tspan><tspan x="-352.4" y="81.1">No fim ao receber um e-mail deve ser criado um ticket que informe se foi aprovado ou se foi negado e precisa passar por um humano.</tspan></text>
+<text font-size="20" fill="#2f9e44" text-anchor="start"><tspan x="-721.1" y="239.7">Leitor de PDF</tspan></text>
+<text font-size="20" fill="#2f9e44" text-anchor="middle"><tspan x="-264.0" y="240.8">Modelo que ler pdf e tem</tspan><tspan x="-264.0" y="265.8">contexto do arquivo</tspan></text>
+<text font-size="20" fill="#2f9e44" text-anchor="middle"><tspan x="198.3" y="248.5">Ticket</tspan></text>
+<text font-size="20" fill="#2f9e44" text-anchor="start"><tspan x="-819.6" y="374.1">Rotina de classificação de e-mails</tspan><tspan x="-819.6" y="399.1">Seleção dos emails</tspan><tspan x="-819.6" y="424.1">Download dos arquivos</tspan><tspan x="-819.6" y="449.1">Extração de dados importantes</tspan><tspan x="-819.6" y="474.1">Descobrir quais são as regras do sistema em cobol e implementar em algo mais acessivel</tspan><tspan x="-819.6" y="499.1">baseado nas informações extraídas das regras, fazer processamento e comunicar com a api do produto</tspan></text>
+</svg>

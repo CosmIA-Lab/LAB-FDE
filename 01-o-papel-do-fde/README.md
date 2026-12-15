@@ -121,6 +121,10 @@ Dos itens da coluna "falta", qual você acha que vai aparecer em outros clientes
 
 </details>
 
+### Soluções enviadas
+
+- [Primeira solução (2026-12-15)](solucoes/README.md), desenhada no Excalidraw, com revisão.
+
 ---
 
 ## Erros comuns e confusões sobre o cargo
